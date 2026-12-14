@@ -1,0 +1,10 @@
+pandas>=2.2,<3
+openpyxl>=3.1.5,<4
+xlrd>=2.0.1,<3
+
+# Audio fallback in non-Windows notebooks
+numpy>=1.26; sys_platform != "win32"
+ipython>=8.18; sys_platform != "win32"
+
+# Test suite
+pytest>=8,<10

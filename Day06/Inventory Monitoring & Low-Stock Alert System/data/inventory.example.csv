@@ -1,0 +1,7 @@
+product_id,name,category,quantity,reorder_level,unit_price
+P101,Laptop,Electronics,24,8,700.00
+P102,Mouse,Electronics,3,5,15.00
+P103,Keyboard,Electronics,12,10,35.00
+P104,Monitor,Electronics,0,4,140.00
+P105,Desk Chair,Furniture,9,3,85.00
+P106,Notebook,Stationery,6,6,2.50

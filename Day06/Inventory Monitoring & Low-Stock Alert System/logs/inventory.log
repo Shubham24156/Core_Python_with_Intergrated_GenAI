@@ -1,0 +1,514 @@
+2026-12-14 04:29:23,838 - INFO - Inventory loaded successfully from CSV: /content/Smart_Inventory_System/data/inventory.csv
+2026-12-14 04:29:23,896 - INFO - Inventory loaded successfully from CSV: /content/Smart_Inventory_System/data/inventory.csv
+2026-12-14 04:32:01,333 - INFO - Inventory loaded successfully from CSV: /content/Smart_Inventory_System/data/inventory.csv
+2026-12-14 04:32:01,333 - INFO - Added 10 items to Laptop. New quantity: 60
+2026-12-14 04:32:01,333 - INFO - Removed 5 items from Laptop. New quantity: 55
+2026-12-14 04:32:01,337 - INFO - Inventory loaded successfully from CSV: /content/Smart_Inventory_System/data/inventory.csv
+2026-12-14 04:38:42,104 - INFO - Inventory loaded successfully from CSV: /content/Smart_Inventory_System/data/inventory.csv
+2026-12-14 04:38:42,104 - INFO - Added 10 items to Laptop. New quantity: 60
+2026-12-14 04:38:42,104 - INFO - Removed 5 items from Laptop. New quantity: 55
+2026-12-14 04:38:42,108 - INFO - Inventory loaded successfully from CSV: /content/Smart_Inventory_System/data/inventory.csv
+2026-12-14 04:38:42,109 - INFO - Added 5 items to Laptop. New quantity: 55
+2026-12-14 04:41:14,389 - INFO - Inventory loaded successfully from CSV: /content/Smart_Inventory_System/data/inventory.csv
+2026-12-14 04:41:36,913 - INFO - Auditory alert (buzzer) played successfully for 2 seconds.
+2026-12-14 04:57:39,672 - INFO - Inventory loaded successfully from CSV: /content/Smart_Inventory_System/data/inventory.csv
+2026-12-14 04:57:39,672 - INFO - Added 10 items to Laptop. New quantity: 60
+2026-12-14 04:57:39,673 - INFO - Removed 5 items from Laptop. New quantity: 55
+2026-12-14 04:57:39,679 - INFO - Inventory loaded successfully from CSV: /content/Smart_Inventory_System/data/inventory.csv
+2026-12-14 04:57:39,680 - INFO - Added 5 items to Laptop. New quantity: 55
+2026-12-14 05:26:04,337 - INFO - Inventory loaded successfully from CSV: /mnt/data/smart_inventory_fixed/data/inventory.csv
+2026-12-14 05:26:04,337 - INFO - Added 10 items to Laptop. New quantity: 60
+2026-12-14 05:26:04,337 - INFO - Removed 5 items from Laptop. New quantity: 55
+2026-12-14 05:26:04,339 - INFO - Inventory loaded successfully from CSV: /mnt/data/smart_inventory_fixed/data/inventory.csv
+2026-12-14 05:26:04,340 - INFO - Added 5 items to Laptop. New quantity: 55
+2026-12-14 10:59:33,863 - INFO - Inventory loaded successfully from CSV: C:\Users\shubkum6\Downloads\Smart_Inventory_System_Fixed\smart_inventory_fixed\data\inventory.csv
+2026-12-14 10:59:49,531 - INFO - Auditory alert played for 2 seconds.
+2026-12-14 10:59:49,542 - INFO - Inventory saved successfully to: C:\Users\shubkum6\Downloads\Smart_Inventory_System_Fixed\smart_inventory_fixed\data\inventory.csv
+2026-12-14 11:00:00,313 - INFO - Inventory loaded successfully from CSV: C:\Users\shubkum6\Downloads\Smart_Inventory_System_Fixed\smart_inventory_fixed\data\inventory.csv
+2026-12-14 11:01:56,992 - INFO - Inventory loaded successfully from CSV: C:\Users\shubkum6\Downloads\Smart_Inventory_System_Fixed\smart_inventory_fixed\data\inventory.csv
+2026-12-14 11:05:34,160 - INFO - Auditory alert played for 2 seconds.
+2026-12-14 11:05:34,168 - INFO - Inventory saved successfully to: C:\Users\shubkum6\Downloads\Smart_Inventory_System_Fixed\smart_inventory_fixed\data\inventory.csv
+2026-12-14 11:07:46,961 - INFO - Inventory loaded successfully from CSV: c:\Users\shubkum6\Downloads\Smart_Inventory_System_Fixed\smart_inventory_fixed\data\inventory.csv
+2026-12-14 11:21:57,850 - INFO - Inventory loaded successfully from CSV: C:\Users\Admin\Downloads\sdfg-main\sdfg-main\Smart_Inventory_System_Fixed\smart_inventory_fixed\data\inventory.csv
+2026-12-14 11:21:57,851 - INFO - Added 10 items to Laptop. New quantity: 60
+2026-12-14 11:21:57,852 - INFO - Removed 5 items from Laptop. New quantity: 55
+2026-12-14 11:21:57,865 - INFO - Inventory loaded successfully from CSV: C:\Users\Admin\Downloads\sdfg-main\sdfg-main\Smart_Inventory_System_Fixed\smart_inventory_fixed\data\inventory.csv
+2026-12-14 11:21:57,870 - INFO - Added 5 items to Laptop. New quantity: 55
+2026-12-14 11:22:59,309 - INFO - Inventory loaded successfully from CSV: c:\Users\Admin\Downloads\sdfg-main\sdfg-main\Smart_Inventory_System_Fixed\smart_inventory_fixed\data\inventory.csv
+2026-12-14 11:22:59,316 - INFO - Updated Laptop quantity to 2
+2026-12-14 11:25:34,354 - INFO - Inventory loaded from C:\Users\Admin\Downloads\sdfg-main\sdfg-main\Smart_Inventory_System_Fixed\smart_inventory_fixed\data\inventory.csv (10 products)
+2026-12-14 11:25:34,355 - INFO - Added 10 items to Laptop. New quantity: 60
+2026-12-14 11:25:34,357 - INFO - Removed 5 items from Laptop. New quantity: 55
+2026-12-14 11:25:34,371 - INFO - Inventory loaded from C:\Users\Admin\Downloads\sdfg-main\sdfg-main\Smart_Inventory_System_Fixed\smart_inventory_fixed\data\inventory.csv (10 products)
+2026-12-14 11:25:34,376 - INFO - Added 5 items to Laptop. New quantity: 55
+2026-12-14 11:25:34,434 - INFO - Inventory loaded from c:\Users\Admin\Downloads\sdfg-main\sdfg-main\Smart_Inventory_System_Fixed\smart_inventory_fixed\data\inventory.csv (10 products)
+2026-12-14 11:25:34,441 - INFO - Added 10 items to Laptop. New quantity: 60
+2026-12-14 11:25:34,442 - WARNING - Out of Stock alert triggered (5 seconds)
+2026-12-14 11:25:34,442 - WARNING - Low Stock alert triggered (5 seconds)
+2026-12-14 11:25:34,443 - INFO - Removed 5 items from Keyboard. New quantity: 7
+2026-12-14 11:25:37,865 - INFO - Inventory loaded from C:\Users\Admin\Downloads\sdfg-main\sdfg-main\Smart_Inventory_System_Fixed\smart_inventory_fixed\data\inventory.csv (10 products)
+2026-12-14 11:27:09,316 - INFO - Inventory loaded from c:\Users\Admin\Downloads\sdfg-main\sdfg-main\Smart_Inventory_System_Fixed\smart_inventory_fixed\data\inventory.csv (10 products)
+2026-12-14 11:28:17,564 - INFO - Inventory loaded from c:\Users\Admin\Downloads\sdfg-main\sdfg-main\Smart_Inventory_System_Fixed\smart_inventory_fixed\data\inventory.csv (10 products)
+2026-12-14 11:28:17,569 - INFO - Product added: Product(P101, Laptop, Qty: 50, Price: $999.99)
+2026-12-14 11:28:17,570 - INFO - Added 10 items to Laptop. New quantity: 60
+2026-12-14 11:28:17,570 - INFO - Removed 5 items from Laptop. New quantity: 55
+2026-12-14 11:28:17,589 - INFO - Starting a new inventory at C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_persist_product_lifecycle0\data\stock.csv
+2026-12-14 11:28:17,592 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_persist_product_lifecycle0\data\stock.csv
+2026-12-14 11:28:17,592 - INFO - Product added: Product(001, Desk, Qty: 7, Price: $4.50)
+2026-12-14 11:28:17,594 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_persist_product_lifecycle0\data\stock.csv
+2026-12-14 11:28:17,595 - WARNING - Low Stock alert triggered (5 seconds)
+2026-12-14 11:28:17,595 - INFO - Removed 4 items from Desk. New quantity: 3
+2026-12-14 11:28:17,627 - INFO - Inventory loaded from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_persist_product_lifecycle0\data\stock.csv (1 products)
+2026-12-14 11:28:17,630 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_persist_product_lifecycle0\data\stock.csv
+2026-12-14 11:28:17,630 - INFO - Updated Desk quantity to 1
+2026-12-14 11:28:17,635 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_persist_product_lifecycle0\data\stock.csv
+2026-12-14 11:28:17,635 - WARNING - Out of Stock alert triggered (5 seconds)
+2026-12-14 11:28:17,636 - INFO - Removed 1 items from Desk. New quantity: 0
+2026-12-14 11:28:17,661 - INFO - Inventory loaded from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_persist_product_lifecycle0\data\stock.csv (1 products)
+2026-12-14 11:28:17,665 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_persist_product_lifecycle0\data\stock.csv
+2026-12-14 11:28:17,666 - WARNING - Low Stock alert triggered (5 seconds)
+2026-12-14 11:28:17,666 - INFO - Added 2 items to Desk. New quantity: 2
+2026-12-14 11:28:17,671 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_persist_product_lifecycle0\data\stock.csv
+2026-12-14 11:28:17,672 - INFO - Product updated: Product(001, Office Desk, Qty: 2, Price: $45.00)
+2026-12-14 11:28:17,691 - INFO - Inventory loaded from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_persist_product_lifecycle0\data\stock.csv (1 products)
+2026-12-14 11:28:17,694 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_persist_product_lifecycle0\data\stock.csv
+2026-12-14 11:28:17,694 - INFO - Product deleted: Product(001, Office Desk, Qty: 2, Price: $45.00)
+2026-12-14 11:28:17,724 - INFO - Inventory loaded from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_persist_product_lifecycle0\data\stock.csv (0 products)
+2026-12-14 11:28:17,734 - INFO - Starting a new inventory at C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_invalid_stock_does_not_sa0\inventory.csv
+2026-12-14 11:28:17,741 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_invalid_stock_does_not_sa0\inventory.csv
+2026-12-14 11:28:17,743 - INFO - Product added: Product(A, Desk, Qty: 8, Price: $5.00)
+2026-12-14 11:28:17,771 - INFO - Starting a new inventory at C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_invalid_stock_does_not_sa1\inventory.csv
+2026-12-14 11:28:17,778 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_invalid_stock_does_not_sa1\inventory.csv
+2026-12-14 11:28:17,779 - INFO - Product added: Product(A, Desk, Qty: 8, Price: $5.00)
+2026-12-14 11:28:17,806 - INFO - Starting a new inventory at C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_invalid_stock_does_not_sa2\inventory.csv
+2026-12-14 11:28:17,811 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_invalid_stock_does_not_sa2\inventory.csv
+2026-12-14 11:28:17,812 - INFO - Product added: Product(A, Desk, Qty: 8, Price: $5.00)
+2026-12-14 11:28:17,836 - INFO - Starting a new inventory at C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_invalid_stock_does_not_sa3\inventory.csv
+2026-12-14 11:28:17,841 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_invalid_stock_does_not_sa3\inventory.csv
+2026-12-14 11:28:17,842 - INFO - Product added: Product(A, Desk, Qty: 8, Price: $5.00)
+2026-12-14 11:28:17,872 - INFO - Starting a new inventory at C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_invalid_stock_does_not_sa4\inventory.csv
+2026-12-14 11:28:17,877 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_invalid_stock_does_not_sa4\inventory.csv
+2026-12-14 11:28:17,877 - INFO - Product added: Product(A, Desk, Qty: 8, Price: $5.00)
+2026-12-14 11:28:17,897 - INFO - Starting a new inventory at C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_invalid_stock_does_not_sa5\inventory.csv
+2026-12-14 11:28:17,903 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_invalid_stock_does_not_sa5\inventory.csv
+2026-12-14 11:28:17,904 - INFO - Product added: Product(A, Desk, Qty: 8, Price: $5.00)
+2026-12-14 11:28:17,928 - INFO - Starting a new inventory at C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_import_preserves_ids_and_0\active.csv
+2026-12-14 11:28:17,931 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_import_preserves_ids_and_0\active.csv
+2026-12-14 11:28:17,932 - INFO - Product added: Product(A, Original, Qty: 5, Price: $10.00)
+2026-12-14 11:28:17,959 - INFO - Inventory loaded from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_import_preserves_ids_and_0\source.csv (1 products)
+2026-12-14 11:28:17,962 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_import_preserves_ids_and_0\active.csv
+2026-12-14 11:28:17,969 - INFO - Inventory loaded from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_import_preserves_ids_and_0\active.csv (1 products)
+2026-12-14 11:28:17,990 - ERROR - Cannot load inventory from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_import_preserves_ids_and_0\source.csv: Row 4: Duplicate product ID 0002.
+2026-12-14 11:28:18,012 - ERROR - Cannot load inventory from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_import_preserves_ids_and_0\source.csv: Row 4: Name is required and must be valid text.
+2026-12-14 11:28:18,035 - ERROR - Cannot load inventory from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_import_preserves_ids_and_0\source.csv: Row 2: Quantity must be a non-negative whole number.
+2026-12-14 11:28:18,059 - ERROR - Cannot load inventory from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_import_preserves_ids_and_0\source.csv: Row 4: Category is required and must be valid text.
+2026-12-14 11:28:18,084 - ERROR - Cannot load inventory from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_import_preserves_ids_and_0\source.csv: Row 4: Reorder level must be a non-negative whole number.
+2026-12-14 11:28:18,110 - ERROR - Cannot load inventory from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_import_preserves_ids_and_0\source.csv: Row 4: Unit price and inventory value must be finite and non-negative.
+2026-12-14 11:28:18,134 - ERROR - Cannot load inventory from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_import_preserves_ids_and_0\source.csv: Row 4: Unit price and inventory value must be finite and non-negative.
+2026-12-14 11:28:18,162 - ERROR - Cannot load inventory from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_import_preserves_ids_and_0\source.csv: Row 4: Unit price and inventory value must be finite and non-negative.
+2026-12-14 11:28:18,186 - ERROR - Cannot load inventory from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_import_preserves_ids_and_0\source.csv: Row 4: Product ID is required and must be valid text.
+2026-12-14 11:28:18,200 - INFO - Starting a new inventory at C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_import_preserves_ids_and_1\active.csv
+2026-12-14 11:28:18,210 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_import_preserves_ids_and_1\active.csv
+2026-12-14 11:28:18,211 - INFO - Product added: Product(A, Original, Qty: 5, Price: $10.00)
+2026-12-14 11:28:18,346 - INFO - Inventory loaded from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_import_preserves_ids_and_1\source.xlsx (1 products)
+2026-12-14 11:28:18,350 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_import_preserves_ids_and_1\active.csv
+2026-12-14 11:28:18,357 - INFO - Inventory loaded from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_import_preserves_ids_and_1\active.csv (1 products)
+2026-12-14 11:28:18,444 - ERROR - Cannot load inventory from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_import_preserves_ids_and_1\source.xlsx: Row 4: Duplicate product ID 0002.
+2026-12-14 11:28:18,542 - ERROR - Cannot load inventory from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_import_preserves_ids_and_1\source.xlsx: Row 4: Name is required and must be valid text.
+2026-12-14 11:28:18,626 - ERROR - Cannot load inventory from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_import_preserves_ids_and_1\source.xlsx: Row 4: Quantity must be a non-negative whole number.
+2026-12-14 11:28:18,724 - ERROR - Cannot load inventory from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_import_preserves_ids_and_1\source.xlsx: Row 4: Category is required and must be valid text.
+2026-12-14 11:28:18,823 - ERROR - Cannot load inventory from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_import_preserves_ids_and_1\source.xlsx: Row 4: Reorder level must be a non-negative whole number.
+2026-12-14 11:28:18,961 - ERROR - Cannot load inventory from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_import_preserves_ids_and_1\source.xlsx: Row 4: Unit price and inventory value must be finite and non-negative.
+2026-12-14 11:28:19,038 - ERROR - Cannot load inventory from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_import_preserves_ids_and_1\source.xlsx: Row 4: Unit price and inventory value must be finite and non-negative.
+2026-12-14 11:28:19,114 - ERROR - Cannot load inventory from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_import_preserves_ids_and_1\source.xlsx: Row 4: Unit price and inventory value must be finite and non-negative.
+2026-12-14 11:28:19,188 - ERROR - Cannot load inventory from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_import_preserves_ids_and_1\source.xlsx: Row 4: Product ID is required and must be valid text.
+2026-12-14 11:28:19,199 - ERROR - Cannot load inventory from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_reject_unreadable_import_0\empty.csv: Missing columns: category, name, product_id, quantity, reorder_level, unit_price
+2026-12-14 11:28:19,199 - ERROR - Cannot load inventory from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_reject_unreadable_import_0\missing.csv: [Errno 2] No such file or directory: 'C:\\Users\\Admin\\AppData\\Local\\Temp\\pytest-of-Admin\\pytest-0\\test_reject_unreadable_import_0\\missing.csv'
+2026-12-14 11:28:19,231 - ERROR - Cannot load inventory from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_reject_unreadable_import_1\empty.csv: The import contains no products.
+2026-12-14 11:28:19,233 - ERROR - Cannot load inventory from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_reject_unreadable_import_1\missing.csv: [Errno 2] No such file or directory: 'C:\\Users\\Admin\\AppData\\Local\\Temp\\pytest-of-Admin\\pytest-0\\test_reject_unreadable_import_1\\missing.csv'
+2026-12-14 11:28:19,263 - ERROR - Cannot load inventory from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_reject_unreadable_import_2\bad.csv: Missing columns: category, quantity, reorder_level, unit_price
+2026-12-14 11:28:19,264 - ERROR - Cannot load inventory from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_reject_unreadable_import_2\missing.csv: [Errno 2] No such file or directory: 'C:\\Users\\Admin\\AppData\\Local\\Temp\\pytest-of-Admin\\pytest-0\\test_reject_unreadable_import_2\\missing.csv'
+2026-12-14 11:28:19,292 - ERROR - Cannot read inventory from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_reject_unreadable_import_3\bad.xlsx
+Traceback (most recent call last):
+  File "C:\Users\Admin\Downloads\sdfg-main\sdfg-main\Smart_Inventory_System_Fixed\smart_inventory_fixed\src\inventory.py", line 58, in _read
+    df = pd.read_excel(path, engine=engine, dtype=str, keep_default_na=False, header=None)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\pandas\io\excel\_base.py", line 495, in read_excel
+    io = ExcelFile(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\pandas\io\excel\_base.py", line 1567, in __init__
+    self._reader = self._engines[engine](
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\pandas\io\excel\_openpyxl.py", line 553, in __init__
+    super().__init__(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\pandas\io\excel\_base.py", line 573, in __init__
+    self.book = self.load_workbook(self.handles.handle, engine_kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\pandas\io\excel\_openpyxl.py", line 572, in load_workbook
+    return load_workbook(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\openpyxl\reader\excel.py", line 346, in load_workbook
+    reader = ExcelReader(filename, read_only, keep_vba,
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\openpyxl\reader\excel.py", line 123, in __init__
+    self.archive = _validate_archive(fn)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\openpyxl\reader\excel.py", line 95, in _validate_archive
+    archive = ZipFile(filename, 'r')
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\zipfile.py", line 1269, in __init__
+    self._RealGetContents()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\zipfile.py", line 1336, in _RealGetContents
+    raise BadZipFile("File is not a zip file")
+zipfile.BadZipFile: File is not a zip file
+2026-12-14 11:28:19,441 - ERROR - Cannot load inventory from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_reject_unreadable_import_3\missing.csv: [Errno 2] No such file or directory: 'C:\\Users\\Admin\\AppData\\Local\\Temp\\pytest-of-Admin\\pytest-0\\test_reject_unreadable_import_3\\missing.csv'
+2026-12-14 11:28:19,462 - ERROR - Cannot read inventory from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_reject_unreadable_import_4\bad.xls
+Traceback (most recent call last):
+  File "C:\Users\Admin\Downloads\sdfg-main\sdfg-main\Smart_Inventory_System_Fixed\smart_inventory_fixed\src\inventory.py", line 58, in _read
+    df = pd.read_excel(path, engine=engine, dtype=str, keep_default_na=False, header=None)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\pandas\io\excel\_base.py", line 495, in read_excel
+    io = ExcelFile(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\pandas\io\excel\_base.py", line 1567, in __init__
+    self._reader = self._engines[engine](
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\pandas\io\excel\_xlrd.py", line 46, in __init__
+    super().__init__(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\pandas\io\excel\_base.py", line 573, in __init__
+    self.book = self.load_workbook(self.handles.handle, engine_kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\pandas\io\excel\_xlrd.py", line 63, in load_workbook
+    return open_workbook(file_contents=data, **engine_kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\xlrd\__init__.py", line 172, in open_workbook
+    bk = open_workbook_xls(
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\xlrd\book.py", line 79, in open_workbook_xls
+    biff_version = bk.getbof(XL_WORKBOOK_GLOBALS)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\xlrd\book.py", line 1284, in getbof
+    bof_error('Expected BOF record; found %r' % self.mem[savpos:savpos+8])
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\xlrd\book.py", line 1278, in bof_error
+    raise XLRDError('Unsupported format, or corrupt file: ' + msg)
+xlrd.biffh.XLRDError: Unsupported format, or corrupt file: Expected BOF record; found b'not a wo'
+2026-12-14 11:28:19,489 - ERROR - Cannot load inventory from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_reject_unreadable_import_4\missing.csv: [Errno 2] No such file or directory: 'C:\\Users\\Admin\\AppData\\Local\\Temp\\pytest-of-Admin\\pytest-0\\test_reject_unreadable_import_4\\missing.csv'
+2026-12-14 11:28:19,502 - ERROR - Cannot load inventory from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_reject_unreadable_import_5\bad.txt: Choose a CSV, XLSX or XLS file.
+2026-12-14 11:28:19,503 - ERROR - Cannot load inventory from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_reject_unreadable_import_5\missing.csv: [Errno 2] No such file or directory: 'C:\\Users\\Admin\\AppData\\Local\\Temp\\pytest-of-Admin\\pytest-0\\test_reject_unreadable_import_5\\missing.csv'
+2026-12-14 11:28:19,530 - ERROR - Cannot load inventory from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_reject_unreadable_import_6\bad.csv: Wrong number of fields on line 2.
+2026-12-14 11:28:19,531 - ERROR - Cannot load inventory from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_reject_unreadable_import_6\missing.csv: [Errno 2] No such file or directory: 'C:\\Users\\Admin\\AppData\\Local\\Temp\\pytest-of-Admin\\pytest-0\\test_reject_unreadable_import_6\\missing.csv'
+2026-12-14 11:28:19,541 - INFO - Starting a new inventory at C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_locked_file_keeps_previou0\stock.csv
+2026-12-14 11:28:19,545 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_locked_file_keeps_previou0\stock.csv
+2026-12-14 11:28:19,546 - INFO - Product added: Product(A, Pen, Qty: 7, Price: $1.00)
+2026-12-14 11:28:19,550 - ERROR - Failed to save inventory to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_locked_file_keeps_previou0\stock.csv
+Traceback (most recent call last):
+  File "C:\Users\Admin\Downloads\sdfg-main\sdfg-main\Smart_Inventory_System_Fixed\smart_inventory_fixed\src\inventory.py", line 107, in _write
+    os.replace(temporary, path)
+  File "C:\Users\Admin\Downloads\sdfg-main\sdfg-main\Smart_Inventory_System_Fixed\smart_inventory_fixed\tests\test_inventory.py", line 139, in locked
+    raise PermissionError("File in use")
+PermissionError: File in use
+2026-12-14 11:28:19,583 - INFO - Inventory loaded from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_locked_file_keeps_previou0\stock.csv (1 products)
+2026-12-14 11:28:19,622 - INFO - All CSV reports generated successfully in the output directory.
+2026-12-14 11:28:19,680 - INFO - Product added: Product(A, Desk, Qty: 10, Price: $10.25)
+2026-12-14 11:28:19,681 - INFO - Product added: Product(B, Chair, Qty: 2, Price: $15.00)
+2026-12-14 11:28:19,682 - WARNING - Low Stock alert triggered (2 seconds)
+2026-12-14 11:28:19,682 - INFO - Product added: Product(C, Lamp, Qty: 0, Price: $9.00)
+2026-12-14 11:28:19,683 - WARNING - Out of Stock alert triggered (2 seconds)
+2026-12-14 11:28:19,728 - INFO - All CSV reports generated successfully in the output directory.
+2026-12-14 11:28:19,816 - INFO - Starting a new inventory at C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_nl_commands0\inventory.csv
+2026-12-14 11:28:19,820 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_nl_commands0\inventory.csv
+2026-12-14 11:28:19,821 - INFO - Product added: Product(P101, Laptop, Qty: 50, Price: $10.00)
+2026-12-14 11:28:19,824 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_nl_commands0\inventory.csv
+2026-12-14 11:28:19,825 - INFO - Product added: Product(P102, Mouse, Qty: 5, Price: $10.00)
+2026-12-14 11:28:19,825 - WARNING - Low Stock alert triggered (2 seconds)
+2026-12-14 11:28:19,830 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_nl_commands0\inventory.csv
+2026-12-14 11:28:19,831 - INFO - Product added: Product(P103, Keyboard, Qty: 12, Price: $10.00)
+2026-12-14 11:28:19,834 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_nl_commands0\inventory.csv
+2026-12-14 11:28:19,834 - INFO - Product added: Product(P104, Monitor, Qty: 0, Price: $10.00)
+2026-12-14 11:28:19,835 - WARNING - Out of Stock alert triggered (2 seconds)
+2026-12-14 11:28:19,838 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_nl_commands0\inventory.csv
+2026-12-14 11:28:19,839 - INFO - Product added: Product(P105, USB Cable, Qty: 20, Price: $10.00)
+2026-12-14 11:28:19,851 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_nl_commands0\inventory.csv
+2026-12-14 11:28:19,852 - INFO - Added 5 items to Laptop. New quantity: 55
+2026-12-14 11:28:19,862 - INFO - Starting a new inventory at C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Tell_me_the0\inventory.csv
+2026-12-14 11:28:19,867 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Tell_me_the0\inventory.csv
+2026-12-14 11:28:19,867 - INFO - Product added: Product(P101, Laptop, Qty: 50, Price: $10.00)
+2026-12-14 11:28:19,871 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Tell_me_the0\inventory.csv
+2026-12-14 11:28:19,872 - INFO - Product added: Product(P102, Mouse, Qty: 5, Price: $10.00)
+2026-12-14 11:28:19,872 - WARNING - Low Stock alert triggered (2 seconds)
+2026-12-14 11:28:19,877 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Tell_me_the0\inventory.csv
+2026-12-14 11:28:19,877 - INFO - Product added: Product(P103, Keyboard, Qty: 12, Price: $10.00)
+2026-12-14 11:28:19,882 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Tell_me_the0\inventory.csv
+2026-12-14 11:28:19,882 - INFO - Product added: Product(P104, Monitor, Qty: 0, Price: $10.00)
+2026-12-14 11:28:19,883 - WARNING - Out of Stock alert triggered (2 seconds)
+2026-12-14 11:28:19,887 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Tell_me_the0\inventory.csv
+2026-12-14 11:28:19,887 - INFO - Product added: Product(P105, USB Cable, Qty: 20, Price: $10.00)
+2026-12-14 11:28:19,889 - WARNING - Low Stock alert triggered (5 seconds)
+2026-12-14 11:28:19,899 - INFO - Starting a new inventory at C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Check_Monit0\inventory.csv
+2026-12-14 11:28:19,904 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Check_Monit0\inventory.csv
+2026-12-14 11:28:19,904 - INFO - Product added: Product(P101, Laptop, Qty: 50, Price: $10.00)
+2026-12-14 11:28:19,908 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Check_Monit0\inventory.csv
+2026-12-14 11:28:19,909 - INFO - Product added: Product(P102, Mouse, Qty: 5, Price: $10.00)
+2026-12-14 11:28:19,909 - WARNING - Low Stock alert triggered (2 seconds)
+2026-12-14 11:28:19,913 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Check_Monit0\inventory.csv
+2026-12-14 11:28:19,914 - INFO - Product added: Product(P103, Keyboard, Qty: 12, Price: $10.00)
+2026-12-14 11:28:19,918 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Check_Monit0\inventory.csv
+2026-12-14 11:28:19,920 - INFO - Product added: Product(P104, Monitor, Qty: 0, Price: $10.00)
+2026-12-14 11:28:19,920 - WARNING - Out of Stock alert triggered (2 seconds)
+2026-12-14 11:28:19,924 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Check_Monit0\inventory.csv
+2026-12-14 11:28:19,924 - INFO - Product added: Product(P105, USB Cable, Qty: 20, Price: $10.00)
+2026-12-14 11:28:19,927 - WARNING - Out of Stock alert triggered (5 seconds)
+2026-12-14 11:28:19,933 - INFO - Starting a new inventory at C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_What_is_the0\inventory.csv
+2026-12-14 11:28:19,936 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_What_is_the0\inventory.csv
+2026-12-14 11:28:19,936 - INFO - Product added: Product(P101, Laptop, Qty: 50, Price: $10.00)
+2026-12-14 11:28:19,939 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_What_is_the0\inventory.csv
+2026-12-14 11:28:19,940 - INFO - Product added: Product(P102, Mouse, Qty: 5, Price: $10.00)
+2026-12-14 11:28:19,940 - WARNING - Low Stock alert triggered (2 seconds)
+2026-12-14 11:28:19,943 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_What_is_the0\inventory.csv
+2026-12-14 11:28:19,943 - INFO - Product added: Product(P103, Keyboard, Qty: 12, Price: $10.00)
+2026-12-14 11:28:19,946 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_What_is_the0\inventory.csv
+2026-12-14 11:28:19,946 - INFO - Product added: Product(P104, Monitor, Qty: 0, Price: $10.00)
+2026-12-14 11:28:19,947 - WARNING - Out of Stock alert triggered (2 seconds)
+2026-12-14 11:28:19,949 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_What_is_the0\inventory.csv
+2026-12-14 11:28:19,950 - INFO - Product added: Product(P105, USB Cable, Qty: 20, Price: $10.00)
+2026-12-14 11:28:19,952 - WARNING - Out of Stock alert triggered (5 seconds)
+2026-12-14 11:28:19,959 - INFO - Starting a new inventory at C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Show_me_low0\inventory.csv
+2026-12-14 11:28:19,962 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Show_me_low0\inventory.csv
+2026-12-14 11:28:19,962 - INFO - Product added: Product(P101, Laptop, Qty: 50, Price: $10.00)
+2026-12-14 11:28:19,965 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Show_me_low0\inventory.csv
+2026-12-14 11:28:19,965 - INFO - Product added: Product(P102, Mouse, Qty: 5, Price: $10.00)
+2026-12-14 11:28:19,966 - WARNING - Low Stock alert triggered (2 seconds)
+2026-12-14 11:28:19,968 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Show_me_low0\inventory.csv
+2026-12-14 11:28:19,969 - INFO - Product added: Product(P103, Keyboard, Qty: 12, Price: $10.00)
+2026-12-14 11:28:19,971 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Show_me_low0\inventory.csv
+2026-12-14 11:28:19,971 - INFO - Product added: Product(P104, Monitor, Qty: 0, Price: $10.00)
+2026-12-14 11:28:19,972 - WARNING - Out of Stock alert triggered (2 seconds)
+2026-12-14 11:28:19,974 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Show_me_low0\inventory.csv
+2026-12-14 11:28:19,974 - INFO - Product added: Product(P105, USB Cable, Qty: 20, Price: $10.00)
+2026-12-14 11:28:19,976 - WARNING - Low Stock alert triggered (5 seconds)
+2026-12-14 11:28:19,984 - INFO - Starting a new inventory at C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Show_me_the0\inventory.csv
+2026-12-14 11:28:19,988 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Show_me_the0\inventory.csv
+2026-12-14 11:28:19,988 - INFO - Product added: Product(P101, Laptop, Qty: 50, Price: $10.00)
+2026-12-14 11:28:19,991 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Show_me_the0\inventory.csv
+2026-12-14 11:28:19,991 - INFO - Product added: Product(P102, Mouse, Qty: 5, Price: $10.00)
+2026-12-14 11:28:19,991 - WARNING - Low Stock alert triggered (2 seconds)
+2026-12-14 11:28:19,994 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Show_me_the0\inventory.csv
+2026-12-14 11:28:19,997 - INFO - Product added: Product(P103, Keyboard, Qty: 12, Price: $10.00)
+2026-12-14 11:28:20,001 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Show_me_the0\inventory.csv
+2026-12-14 11:28:20,002 - INFO - Product added: Product(P104, Monitor, Qty: 0, Price: $10.00)
+2026-12-14 11:28:20,002 - WARNING - Out of Stock alert triggered (2 seconds)
+2026-12-14 11:28:20,005 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Show_me_the0\inventory.csv
+2026-12-14 11:28:20,005 - INFO - Product added: Product(P105, USB Cable, Qty: 20, Price: $10.00)
+2026-12-14 11:28:20,007 - WARNING - Low Stock alert triggered (5 seconds)
+2026-12-14 11:28:20,008 - WARNING - Low Stock alert triggered (2 seconds)
+2026-12-14 11:28:20,018 - INFO - Starting a new inventory at C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Which_produ0\inventory.csv
+2026-12-14 11:28:20,022 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Which_produ0\inventory.csv
+2026-12-14 11:28:20,023 - INFO - Product added: Product(P101, Laptop, Qty: 50, Price: $10.00)
+2026-12-14 11:28:20,026 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Which_produ0\inventory.csv
+2026-12-14 11:28:20,026 - INFO - Product added: Product(P102, Mouse, Qty: 5, Price: $10.00)
+2026-12-14 11:28:20,026 - WARNING - Low Stock alert triggered (2 seconds)
+2026-12-14 11:28:20,029 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Which_produ0\inventory.csv
+2026-12-14 11:28:20,029 - INFO - Product added: Product(P103, Keyboard, Qty: 12, Price: $10.00)
+2026-12-14 11:28:20,032 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Which_produ0\inventory.csv
+2026-12-14 11:28:20,032 - INFO - Product added: Product(P104, Monitor, Qty: 0, Price: $10.00)
+2026-12-14 11:28:20,033 - WARNING - Out of Stock alert triggered (2 seconds)
+2026-12-14 11:28:20,036 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Which_produ0\inventory.csv
+2026-12-14 11:28:20,036 - INFO - Product added: Product(P105, USB Cable, Qty: 20, Price: $10.00)
+2026-12-14 11:28:20,038 - WARNING - Low Stock alert triggered (5 seconds)
+2026-12-14 11:28:20,046 - INFO - Starting a new inventory at C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_List_produc0\inventory.csv
+2026-12-14 11:28:20,052 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_List_produc0\inventory.csv
+2026-12-14 11:28:20,052 - INFO - Product added: Product(P101, Laptop, Qty: 50, Price: $10.00)
+2026-12-14 11:28:20,055 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_List_produc0\inventory.csv
+2026-12-14 11:28:20,055 - INFO - Product added: Product(P102, Mouse, Qty: 5, Price: $10.00)
+2026-12-14 11:28:20,055 - WARNING - Low Stock alert triggered (2 seconds)
+2026-12-14 11:28:20,061 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_List_produc0\inventory.csv
+2026-12-14 11:28:20,061 - INFO - Product added: Product(P103, Keyboard, Qty: 12, Price: $10.00)
+2026-12-14 11:28:20,064 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_List_produc0\inventory.csv
+2026-12-14 11:28:20,064 - INFO - Product added: Product(P104, Monitor, Qty: 0, Price: $10.00)
+2026-12-14 11:28:20,065 - WARNING - Out of Stock alert triggered (2 seconds)
+2026-12-14 11:28:20,067 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_List_produc0\inventory.csv
+2026-12-14 11:28:20,068 - INFO - Product added: Product(P105, USB Cable, Qty: 20, Price: $10.00)
+2026-12-14 11:28:20,069 - WARNING - Low Stock alert triggered (5 seconds)
+2026-12-14 11:28:20,076 - INFO - Starting a new inventory at C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Show_out_of0\inventory.csv
+2026-12-14 11:28:20,079 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Show_out_of0\inventory.csv
+2026-12-14 11:28:20,080 - INFO - Product added: Product(P101, Laptop, Qty: 50, Price: $10.00)
+2026-12-14 11:28:20,082 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Show_out_of0\inventory.csv
+2026-12-14 11:28:20,082 - INFO - Product added: Product(P102, Mouse, Qty: 5, Price: $10.00)
+2026-12-14 11:28:20,083 - WARNING - Low Stock alert triggered (2 seconds)
+2026-12-14 11:28:20,085 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Show_out_of0\inventory.csv
+2026-12-14 11:28:20,085 - INFO - Product added: Product(P103, Keyboard, Qty: 12, Price: $10.00)
+2026-12-14 11:28:20,089 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Show_out_of0\inventory.csv
+2026-12-14 11:28:20,089 - INFO - Product added: Product(P104, Monitor, Qty: 0, Price: $10.00)
+2026-12-14 11:28:20,089 - WARNING - Out of Stock alert triggered (2 seconds)
+2026-12-14 11:28:20,089 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Show_out_of0\inventory.csv
+2026-12-14 11:28:20,089 - INFO - Product added: Product(P105, USB Cable, Qty: 20, Price: $10.00)
+2026-12-14 11:28:20,100 - WARNING - Out of Stock alert triggered (5 seconds)
+2026-12-14 11:28:20,114 - INFO - Starting a new inventory at C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Which_produ1\inventory.csv
+2026-12-14 11:28:20,117 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Which_produ1\inventory.csv
+2026-12-14 11:28:20,118 - INFO - Product added: Product(P101, Laptop, Qty: 50, Price: $10.00)
+2026-12-14 11:28:20,120 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Which_produ1\inventory.csv
+2026-12-14 11:28:20,121 - INFO - Product added: Product(P102, Mouse, Qty: 5, Price: $10.00)
+2026-12-14 11:28:20,121 - WARNING - Low Stock alert triggered (2 seconds)
+2026-12-14 11:28:20,125 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Which_produ1\inventory.csv
+2026-12-14 11:28:20,126 - INFO - Product added: Product(P103, Keyboard, Qty: 12, Price: $10.00)
+2026-12-14 11:28:20,128 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Which_produ1\inventory.csv
+2026-12-14 11:28:20,129 - INFO - Product added: Product(P104, Monitor, Qty: 0, Price: $10.00)
+2026-12-14 11:28:20,129 - WARNING - Out of Stock alert triggered (2 seconds)
+2026-12-14 11:28:20,132 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_Which_produ1\inventory.csv
+2026-12-14 11:28:20,133 - INFO - Product added: Product(P105, USB Cable, Qty: 20, Price: $10.00)
+2026-12-14 11:28:20,134 - WARNING - Out of Stock alert triggered (5 seconds)
+2026-12-14 11:28:20,145 - INFO - Starting a new inventory at C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_List_empty_0\inventory.csv
+2026-12-14 11:28:20,149 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_List_empty_0\inventory.csv
+2026-12-14 11:28:20,150 - INFO - Product added: Product(P101, Laptop, Qty: 50, Price: $10.00)
+2026-12-14 11:28:20,153 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_List_empty_0\inventory.csv
+2026-12-14 11:28:20,153 - INFO - Product added: Product(P102, Mouse, Qty: 5, Price: $10.00)
+2026-12-14 11:28:20,153 - WARNING - Low Stock alert triggered (2 seconds)
+2026-12-14 11:28:20,156 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_List_empty_0\inventory.csv
+2026-12-14 11:28:20,156 - INFO - Product added: Product(P103, Keyboard, Qty: 12, Price: $10.00)
+2026-12-14 11:28:20,159 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_List_empty_0\inventory.csv
+2026-12-14 11:28:20,159 - INFO - Product added: Product(P104, Monitor, Qty: 0, Price: $10.00)
+2026-12-14 11:28:20,160 - WARNING - Out of Stock alert triggered (2 seconds)
+2026-12-14 11:28:20,163 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_alerts_List_empty_0\inventory.csv
+2026-12-14 11:28:20,163 - INFO - Product added: Product(P105, USB Cable, Qty: 20, Price: $10.00)
+2026-12-14 11:28:20,165 - WARNING - Out of Stock alert triggered (5 seconds)
+2026-12-14 11:28:20,172 - INFO - Starting a new inventory at C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_read_only_commands0\inventory.csv
+2026-12-14 11:28:20,176 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_read_only_commands0\inventory.csv
+2026-12-14 11:28:20,177 - INFO - Product added: Product(P101, Laptop, Qty: 50, Price: $10.00)
+2026-12-14 11:28:20,180 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_read_only_commands0\inventory.csv
+2026-12-14 11:28:20,180 - INFO - Product added: Product(P102, Mouse, Qty: 5, Price: $10.00)
+2026-12-14 11:28:20,181 - WARNING - Low Stock alert triggered (2 seconds)
+2026-12-14 11:28:20,183 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_read_only_commands0\inventory.csv
+2026-12-14 11:28:20,184 - INFO - Product added: Product(P103, Keyboard, Qty: 12, Price: $10.00)
+2026-12-14 11:28:20,187 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_read_only_commands0\inventory.csv
+2026-12-14 11:28:20,187 - INFO - Product added: Product(P104, Monitor, Qty: 0, Price: $10.00)
+2026-12-14 11:28:20,187 - WARNING - Out of Stock alert triggered (2 seconds)
+2026-12-14 11:28:20,191 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_read_only_commands0\inventory.csv
+2026-12-14 11:28:20,191 - INFO - Product added: Product(P105, USB Cable, Qty: 20, Price: $10.00)
+2026-12-14 11:28:20,201 - INFO - Starting a new inventory at C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_updates_save_and_w0\inventory.csv
+2026-12-14 11:28:20,208 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_updates_save_and_w0\inventory.csv
+2026-12-14 11:28:20,208 - INFO - Product added: Product(P101, Laptop, Qty: 50, Price: $10.00)
+2026-12-14 11:28:20,211 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_updates_save_and_w0\inventory.csv
+2026-12-14 11:28:20,211 - INFO - Product added: Product(P102, Mouse, Qty: 5, Price: $10.00)
+2026-12-14 11:28:20,211 - WARNING - Low Stock alert triggered (2 seconds)
+2026-12-14 11:28:20,212 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_updates_save_and_w0\inventory.csv
+2026-12-14 11:28:20,212 - INFO - Product added: Product(P103, Keyboard, Qty: 12, Price: $10.00)
+2026-12-14 11:28:20,222 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_updates_save_and_w0\inventory.csv
+2026-12-14 11:28:20,222 - INFO - Product added: Product(P104, Monitor, Qty: 0, Price: $10.00)
+2026-12-14 11:28:20,222 - WARNING - Out of Stock alert triggered (2 seconds)
+2026-12-14 11:28:20,225 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_updates_save_and_w0\inventory.csv
+2026-12-14 11:28:20,225 - INFO - Product added: Product(P105, USB Cable, Qty: 20, Price: $10.00)
+2026-12-14 11:28:20,229 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_updates_save_and_w0\inventory.csv
+2026-12-14 11:28:20,229 - INFO - Added 10 items to Laptop. New quantity: 60
+2026-12-14 11:28:20,233 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_updates_save_and_w0\inventory.csv
+2026-12-14 11:28:20,233 - WARNING - Low Stock alert triggered (5 seconds)
+2026-12-14 11:28:20,233 - INFO - Removed 5 items from Keyboard. New quantity: 7
+2026-12-14 11:28:20,236 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_updates_save_and_w0\inventory.csv
+2026-12-14 11:28:20,236 - INFO - Updated Mouse quantity to 40
+2026-12-14 11:28:20,239 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_updates_save_and_w0\inventory.csv
+2026-12-14 11:28:20,239 - INFO - Updated Laptop quantity to 25
+2026-12-14 11:28:20,243 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_updates_save_and_w0\inventory.csv
+2026-12-14 11:28:20,243 - WARNING - Out of Stock alert triggered (5 seconds)
+2026-12-14 11:28:20,244 - INFO - Updated Keyboard quantity to 0
+2026-12-14 11:28:20,246 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_updates_save_and_w0\inventory.csv
+2026-12-14 11:28:20,247 - INFO - Added 5 items to USB Cable. New quantity: 25
+2026-12-14 11:28:20,263 - INFO - Inventory loaded from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_spoken_updates_save_and_w0\inventory.csv (5 products)
+2026-12-14 11:28:20,270 - INFO - Starting a new inventory at C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_unclear_or_invalid_comman0\inventory.csv
+2026-12-14 11:28:20,273 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_unclear_or_invalid_comman0\inventory.csv
+2026-12-14 11:28:20,274 - INFO - Product added: Product(P101, Laptop, Qty: 50, Price: $10.00)
+2026-12-14 11:28:20,277 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_unclear_or_invalid_comman0\inventory.csv
+2026-12-14 11:28:20,277 - INFO - Product added: Product(P102, Mouse, Qty: 5, Price: $10.00)
+2026-12-14 11:28:20,277 - WARNING - Low Stock alert triggered (2 seconds)
+2026-12-14 11:28:20,280 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_unclear_or_invalid_comman0\inventory.csv
+2026-12-14 11:28:20,280 - INFO - Product added: Product(P103, Keyboard, Qty: 12, Price: $10.00)
+2026-12-14 11:28:20,282 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_unclear_or_invalid_comman0\inventory.csv
+2026-12-14 11:28:20,283 - INFO - Product added: Product(P104, Monitor, Qty: 0, Price: $10.00)
+2026-12-14 11:28:20,284 - WARNING - Out of Stock alert triggered (2 seconds)
+2026-12-14 11:28:20,287 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_unclear_or_invalid_comman0\inventory.csv
+2026-12-14 11:28:20,287 - INFO - Product added: Product(P105, USB Cable, Qty: 20, Price: $10.00)
+2026-12-14 11:28:20,291 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-0\test_unclear_or_invalid_comman0\inventory.csv
+2026-12-14 11:28:20,291 - INFO - Product added: Product(P106, Laptop, Qty: 8, Price: $1.00)
+2026-12-14 11:28:20,303 - WARNING - Command rejected: Product 'usb cables to stock and remove 1' not found.
+2026-12-14 11:28:20,304 - WARNING - Command rejected: Insufficient stock for Keyboard. Available: 12, requested removal: 100
+2026-12-14 11:28:20,304 - WARNING - Command rejected: Multiple matches for 'laptops'. Use a product ID.
+2026-12-14 11:28:20,304 - WARNING - Command rejected: Multiple products named 'laptop'. Use the product ID.
+2026-12-14 11:28:20,305 - WARNING - Command rejected: Product 'unknown' not found.
+2026-12-14 11:28:22,021 - INFO - Windows buzzer completed (2 seconds).
+2026-12-14 11:29:02,834 - INFO - Windows buzzer completed (2 seconds).
+2026-12-14 11:29:02,835 - ERROR - Failed to play audio alert: No sound device
+Traceback (most recent call last):
+  File "C:\Users\Admin\Downloads\sdfg-main\sdfg-main\Smart_Inventory_System_Fixed\smart_inventory_fixed\src\alerts.py", line 19, in trigger_buzzer
+    winsound.Beep(1000, duration_ms)
+  File "C:\Users\Admin\Downloads\sdfg-main\sdfg-main\Smart_Inventory_System_Fixed\smart_inventory_fixed\tests\test_interfaces.py", line 20, in beep
+    raise RuntimeError("No sound device")
+RuntimeError: No sound device
+2026-12-14 11:29:02,862 - INFO - Starting a new inventory at C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-1\test_cli_uses_shared_duration_0\store.csv
+2026-12-14 11:29:02,867 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-1\test_cli_uses_shared_duration_0\store.csv
+2026-12-14 11:29:02,868 - INFO - Product added: Product(01, Keyboard, Qty: 12, Price: $45.00)
+2026-12-14 11:29:02,873 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-1\test_cli_uses_shared_duration_0\store.csv
+2026-12-14 11:29:02,873 - WARNING - Low Stock alert triggered (5 seconds)
+2026-12-14 11:29:02,874 - INFO - Removed 2 items from Keyboard. New quantity: 10
+2026-12-14 11:29:02,875 - WARNING - Low Stock alert triggered (5 seconds)
+2026-12-14 11:29:02,881 - WARNING - Low Stock alert triggered (5 seconds)
+2026-12-14 11:29:02,914 - INFO - Inventory loaded from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-1\test_cli_uses_shared_duration_0\store.csv (1 products)
+2026-12-14 11:29:03,459 - INFO - Starting a new inventory at C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-1\test_desktop_workflow0\store.csv
+2026-12-14 11:29:03,572 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-1\test_desktop_workflow0\store.csv
+2026-12-14 11:29:03,573 - INFO - Product added: Product(P1, Desk Chair, Qty: 10, Price: $15.00)
+2026-12-14 11:29:03,577 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-1\test_desktop_workflow0\store.csv
+2026-12-14 11:29:03,577 - INFO - Product added: Product(P2, USB Cable, Qty: 20, Price: $10.00)
+2026-12-14 11:29:03,583 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-1\test_desktop_workflow0\store.csv
+2026-12-14 11:29:03,584 - WARNING - Low Stock alert triggered (5 seconds)
+2026-12-14 11:29:03,586 - INFO - Removed 6 items from Desk Chair. New quantity: 4
+2026-12-14 11:29:03,589 - WARNING - Low Stock alert triggered (5 seconds)
+2026-12-14 11:29:03,590 - WARNING - Low Stock alert triggered (5 seconds)
+2026-12-14 11:29:03,594 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-1\test_desktop_workflow0\store.csv
+2026-12-14 11:29:03,595 - WARNING - Out of Stock alert triggered (5 seconds)
+2026-12-14 11:29:03,595 - INFO - Updated Desk Chair quantity to 0
+2026-12-14 11:29:03,598 - WARNING - Out of Stock alert triggered (5 seconds)
+2026-12-14 11:29:03,617 - INFO - Inventory loaded from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-1\test_desktop_workflow0\store.csv (2 products)
+2026-12-14 11:29:03,620 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-1\test_desktop_workflow0\store.csv
+2026-12-14 11:29:03,621 - INFO - Product deleted: Product(P1, Desk Chair, Qty: 0, Price: $15.00)
+2026-12-14 11:29:03,639 - INFO - Inventory loaded from C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-1\test_desktop_workflow0\store.csv (1 products)
+2026-12-14 11:29:04,880 - INFO - Starting a new inventory at C:\Users\Admin\AppData\Local\Temp\tmpk87a9wqt\stock.csv
+2026-12-14 11:29:05,770 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\tmpk87a9wqt\stock.csv
+2026-12-14 11:29:05,770 - INFO - Product added: Product(001, Mouse, Qty: 30, Price: $25.50)
+2026-12-14 11:29:06,022 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\tmpk87a9wqt\stock.csv
+2026-12-14 11:29:06,022 - INFO - Product updated: Product(001, Wireless Mouse, Qty: 30, Price: $25.50)
+2026-12-14 11:29:06,154 - INFO - Inventory loaded from C:\Users\Admin\AppData\Local\Temp\tmpk87a9wqt\stock.csv (1 products)
+2026-12-14 11:29:06,162 - INFO - Inventory loaded from c:\Users\Admin\Downloads\sdfg-main\sdfg-main\Smart_Inventory_System_Fixed\smart_inventory_fixed\data\inventory.csv (10 products)
+2026-12-14 11:29:06,167 - INFO - Inventory saved to C:\Users\Admin\AppData\Local\Temp\tmpk87a9wqt\stock.csv
+2026-12-14 11:29:06,535 - WARNING - Low Stock alert triggered (5 seconds)
+2026-12-14 11:29:11,552 - INFO - Windows buzzer completed (5 seconds).
+2026-12-14 11:31:02,418 - INFO - Inventory loaded from c:\Users\Admin\Downloads\sdfg-main\sdfg-main\Smart_Inventory_System_Fixed\smart_inventory_fixed\data\inventory.csv (10 products)
+2026-12-14 11:31:03,190 - WARNING - Out of Stock alert triggered (2 seconds)
+2026-12-14 11:32:09,121 - INFO - Inventory loaded from C:\Users\Admin\Downloads\sdfg-main\sdfg-main\Smart_Inventory_System_Fixed\smart_inventory_fixed\data\inventory.csv (10 products)
+2026-12-14 11:32:30,855 - WARNING - Low Stock alert triggered (2 seconds)
+2026-12-14 11:32:32,884 - INFO - Windows buzzer completed (2 seconds).
+2026-12-14 11:32:44,980 - WARNING - Out of Stock alert triggered (2 seconds)
+2026-12-14 11:32:46,985 - INFO - Windows buzzer completed (2 seconds).
+2026-12-14 11:32:54,620 - WARNING - Low Stock alert triggered (2 seconds)
+2026-12-14 11:32:56,639 - INFO - Windows buzzer completed (2 seconds).
+2026-12-14 11:33:09,089 - INFO - All CSV reports generated successfully in the output directory.
+2026-12-14 11:33:16,449 - INFO - All CSV reports generated successfully in the output directory.
+2026-12-14 11:33:19,058 - INFO - All CSV reports generated successfully in the output directory.
+2026-12-14 11:34:11,854 - INFO - All CSV reports generated successfully in the output directory.
+2026-12-14 11:34:21,089 - INFO - Inventory loaded from C:\Users\Admin\Downloads\sdfg-main\sdfg-main\Smart_Inventory_System_Fixed\smart_inventory_fixed\data\inventory.csv (10 products)
+2026-12-14 11:34:21,841 - INFO - Inventory loaded from C:\Users\Admin\Downloads\sdfg-main\sdfg-main\Smart_Inventory_System_Fixed\smart_inventory_fixed\data\inventory.csv (10 products)
+2026-12-14 11:34:24,698 - INFO - All CSV reports generated successfully in the output directory.
+2026-12-14 11:38:08,228 - INFO - Inventory loaded from c:\Users\Admin\Downloads\sdfg-main\sdfg-main\Smart_Inventory_System_Fixed\smart_inventory_fixed\data\inventory.csv (10 products)
+2026-12-14 12:05:31,638 - INFO - Inventory loaded from C:\Users\Admin\Downloads\sdfg-main\sdfg-main\Smart_Inventory_System_Fixed\smart_inventory_fixed\data\inventory.csv (10 products)
+2026-12-14 12:06:08,169 - WARNING - Low Stock alert triggered (2 seconds)
+2026-12-14 12:06:10,193 - INFO - Windows buzzer completed (2 seconds).
+2026-12-14 12:07:27,059 - INFO - Inventory saved to C:\Users\Admin\Downloads\sdfg-main\sdfg-main\Smart_Inventory_System_Fixed\smart_inventory_fixed\data\inventory.csv
+2026-12-14 12:07:27,059 - INFO - Added 10 items to Laptop. New quantity: 60
+2026-12-14 12:13:57,525 - WARNING - Out of Stock alert triggered (2 seconds)
+2026-12-14 12:13:59,543 - INFO - Windows buzzer completed (2 seconds).
+2026-12-14 12:14:00,662 - WARNING - Low Stock alert triggered (2 seconds)
+2026-12-14 12:14:02,672 - INFO - Windows buzzer completed (2 seconds).
+2026-12-14 12:14:14,931 - WARNING - Low Stock alert triggered (2 seconds)
+2026-12-14 12:14:16,031 - WARNING - Out of Stock alert triggered (2 seconds)
+2026-12-14 12:14:16,958 - INFO - Windows buzzer completed (2 seconds).
+2026-12-14 12:14:18,962 - INFO - Windows buzzer completed (2 seconds).
+2026-12-14 12:15:33,556 - WARNING - Low Stock alert triggered (2 seconds)
+2026-12-14 12:15:35,564 - INFO - Windows buzzer completed (2 seconds).
+2026-12-14 12:15:47,446 - INFO - Inventory loaded from C:\Users\Admin\Downloads\sdfg-main\sdfg-main\Smart_Inventory_System_Fixed\smart_inventory_fixed\data\inventory.csv (10 products)
+2026-12-14 12:17:21,446 - INFO - All CSV reports generated successfully in the output directory.
+2026-12-14 12:18:53,601 - INFO - Inventory saved to C:\Users\Admin\Downloads\sdfg-main\sdfg-main\Smart_Inventory_System_Fixed\smart_inventory_fixed\data\inventory.csv
+2026-12-14 12:18:53,601 - INFO - Added 10 items to Laptop. New quantity: 70
+2026-12-14 12:19:10,726 - WARNING - Out of Stock alert triggered (2 seconds)
+2026-12-14 12:19:12,736 - INFO - Windows buzzer completed (2 seconds).
+2026-12-14 12:19:24,726 - ERROR - Desktop action failed: [Errno 13] Permission denied: 'C:\\Users\\Admin\\Downloads\\sdfg-main\\sdfg-main\\Smart_Inventory_System_Fixed\\smart_inventory_fixed\\output\\out_of_stock_report.csv'
+2026-12-14 12:20:45,678 - INFO - Inventory saved to C:\Users\Admin\Downloads\sdfg-main\sdfg-main\Smart_Inventory_System_Fixed\smart_inventory_fixed\data\inventory.csv
+2026-12-14 12:20:45,678 - INFO - Product updated: Product(P101, Laptop, Qty: 40, Price: $999.99)
+2026-12-14 14:07:21,869 - INFO - Inventory loaded from C:\Users\Admin\Downloads\sdfg-main\sdfg-main\Smart_Inventory_System_Fixed\smart_inventory_fixed\data\inventory.csv (10 products)
+2026-12-14 14:10:19,353 - INFO - Inventory loaded from C:\Users\Admin\Downloads\sdfg-main\sdfg-main\Smart_Inventory_System_Fixed\smart_inventory_fixed\data\inventory.csv (10 products)
+2026-12-14 14:10:24,446 - INFO - All CSV reports generated successfully in the output directory.
+2026-12-14 14:11:06,352 - INFO - Inventory saved to C:\Users\Admin\Downloads\sdfg-main\sdfg-main\Smart_Inventory_System_Fixed\smart_inventory_fixed\data\inventory.csv
+2026-12-14 14:11:06,352 - INFO - Product added: Product(p333, anaconda, Qty: 34, Price: $100.00)
+2026-12-14 14:11:16,243 - INFO - Inventory saved to C:\Users\Admin\Downloads\sdfg-main\sdfg-main\Smart_Inventory_System_Fixed\smart_inventory_fixed\data\inventory.csv
+2026-12-14 14:11:16,243 - INFO - Product deleted: Product(p333, anaconda, Qty: 34, Price: $100.00)
+2026-12-14 15:05:41,643 - INFO - Inventory loaded from C:\Users\Admin\Documents\Day06\Inventory Monitoring & Low-Stock Alert System\data\inventory.csv (10 products)
